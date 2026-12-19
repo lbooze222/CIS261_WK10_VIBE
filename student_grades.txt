@@ -1,0 +1,5 @@
+name|id|test1|test2|test3|average|grade
+Laura|1234|67|78|99|81.33|B
+Tim|2234|78|89|99|88.67|B
+Lo|3234|88|99|69|85.33|B
+Lime|4234|90|89|88|89.00|B
